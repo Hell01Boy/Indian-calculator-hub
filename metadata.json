@@ -1,0 +1,6 @@
+{
+  "name": "Indian Calculator Hub",
+  "description": "A clean, modern financial and everyday calculator hub designed for India with EMI, GST, SIP, Percentage, Discount, and FD/RD calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
